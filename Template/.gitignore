@@ -1,0 +1,12 @@
+build/
+host*/build
+bitstream
+models
+*.exe
+weights
+*.txt
+!CMakeLists.txt
+__pycache__
+*/__pycache__
+out.log
+*/routes

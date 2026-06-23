@@ -1,0 +1,1624 @@
+num_image 3
+Error after final pixel values comparison:
+[info]  Relative L1: 0.00692646
+[info]  Relative L2: 0.0195649
+[info]  Cosine similarity: 1.00002
+[info]  RMSE: 0.0163813 | Max error: 0.25
+****NOTE:Using the reference pixel values for debugging purpose.****
+pixel_values size 6537216
+Total seq len: 4256
+Error after patch embedding comparison:
+[info]  Relative L1: 1.00615e-07
+[info]  Relative L2: 2.31609e-05
+[info]  Cosine similarity: 1
+[info]  RMSE: 1.20638e-05 | Max error: 0.015625
+Error after pos embed comparison:
+[info]  Relative L1: 0.00163843
+[info]  Relative L2: 0.00297021
+[info]  Cosine similarity: 0.999986
+[info]  RMSE: 0.00171774 | Max error: 0.125
+Error after hidden_states_plus_pos_embeds:
+[info]  Relative L1: 0.00193885
+[info]  Relative L2: 0.0028333
+[info]  Cosine similarity: 0.999981
+[info]  RMSE: 0.00212978 | Max error: 0.1875
+Error after rotary_pos_emb comparison:
+[info]  Relative L1: 0.000702502
+[info]  Relative L2: 0.000932046
+[info]  Cosine similarity: 0.999978
+[info]  RMSE: 0.00787181 | Max error: 0.115799
+Error after position_embeddings_cos comparison:
+[info]  Relative L1: 0.00179018
+[info]  Relative L2: 0.00660898
+[info]  Cosine similarity: 1.00003
+[info]  RMSE: 0.00578337 | Max error: 0.105255
+Error after position_embeddings_sin comparison:
+[info]  Relative L1: 0.00443026
+[info]  Relative L2: 0.0110266
+[info]  Cosine similarity: 0.999946
+[info]  RMSE: 0.00533869 | Max error: 0.0560873
+Processing vision layer 0
+****NOTE:Using the reference hidden states for debugging purpose.****
+Error after norm1 layer 0 comparison:
+[info]  Relative L1: 0.00280138
+[info]  Relative L2: 0.00407893
+[info]  Cosine similarity: 0.999908
+[info]  RMSE: 0.00131843 | Max error: 0.0625
+| NPU time raw: 24231480ns us                              |
+Error after qkv mm layer 0 comparison:
+[info]  Relative L1: 0.00260389
+[info]  Relative L2: 0.00269979
+[info]  Cosine similarity: 1
+[info]  RMSE: 0.00281796 | Max error: 0.0579834
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 0:
+[info]  Relative L1: 0.0037396
+[info]  Relative L2: 0.00714359
+[info]  Cosine similarity: 0.999932
+[info]  RMSE: 0.010732 | Max error: 0.4375
+[info]  Relative L1: 0.0043696
+[info]  Relative L2: 0.00786355
+[info]  Cosine similarity: 1.00004
+[info]  RMSE: 0.00763513 | Max error: 0.472656
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 0 comparison:
+[info]  Relative L1: 0.00780995
+[info]  Relative L2: 0.00979209
+[info]  Cosine similarity: 0.999942
+[info]  RMSE: 0.00121912 | Max error: 0.078125
+| NPU time o projection: 10012810ns us                     |
+Error after o projection layer 0 comparison:
+[info]  Relative L1: 0.00429649
+[info]  Relative L2: 0.00473485
+[info]  Cosine similarity: 0.999879
+[info]  RMSE: 0.00262978 | Max error: 0.0810032
+Error after residual add layer 0 comparison:
+[info]  Relative L1: 0.0031365
+[info]  Relative L2: 0.00367145
+[info]  Cosine similarity: 1.00001
+[info]  RMSE: 0.00296799 | Max error: 0.113197
+Error after norm2 layer 0 comparison:
+[info]  Relative L1: 0.00773096
+[info]  Relative L2: 0.00633029
+[info]  Cosine similarity: 0.999899
+[info]  RMSE: 0.00419091 | Max error: 0.25
+| NPU time mlp fc1: 31070641ns us                          |
+Error after mlp fc1 layer no gelu 0 comparison:
+[info]  Relative L1: 0.0025401
+[info]  Relative L2: 0.00254778
+[info]  Cosine similarity: 1.00032
+[info]  RMSE: 0.00655274 | Max error: 0.181244
+Error after mlp fc1 gelu layer 0 comparison:
+[info]  Relative L1: 0.00895139
+[info]  Relative L2: 0.00732549
+[info]  Cosine similarity: 0.999941
+[info]  RMSE: 0.00178548 | Max error: 0.25
+Error after mlp fc2 layer 0 comparison:
+[info]  Relative L1: 0.00705871
+[info]  Relative L2: 0.00695861
+[info]  Cosine similarity: 0.999864
+[info]  RMSE: 0.00460978 | Max error: 0.127253
+Error after mlp residual add layer 0 comparison:
+[info]  Relative L1: 0.00531433
+[info]  Relative L2: 0.00568303
+[info]  Cosine similarity: 0.999911
+[info]  RMSE: 0.00458749 | Max error: 0.188501
+Processing vision layer 1
+Error after norm1 layer 1 comparison:
+[info]  Relative L1: 0.00976026
+[info]  Relative L2: 0.00747335
+[info]  Cosine similarity: 0.999963
+[info]  RMSE: 0.00421348 | Max error: 0.1875
+| NPU time raw: 20843432ns us                              |
+Error after qkv mm layer 1 comparison:
+[info]  Relative L1: 0.00674509
+[info]  Relative L2: 0.00604645
+[info]  Cosine similarity: 1.00007
+[info]  RMSE: 0.00671549 | Max error: 0.0853648
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 1:
+[info]  Relative L1: 0.00687975
+[info]  Relative L2: 0.00889754
+[info]  Cosine similarity: 0.999916
+[info]  RMSE: 0.0132451 | Max error: 0.685547
+[info]  Relative L1: 0.00840316
+[info]  Relative L2: 0.0108283
+[info]  Cosine similarity: 0.999862
+[info]  RMSE: 0.0126566 | Max error: 0.609375
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 1 comparison:
+[info]  Relative L1: 0.0134951
+[info]  Relative L2: 0.0121511
+[info]  Cosine similarity: 0.999839
+[info]  RMSE: 0.00316271 | Max error: 0.203125
+| NPU time o projection: 10335721ns us                     |
+Error after o projection layer 1 comparison:
+[info]  Relative L1: 0.00660987
+[info]  Relative L2: 0.00555742
+[info]  Cosine similarity: 0.999879
+[info]  RMSE: 0.00379973 | Max error: 0.107188
+Error after residual add layer 1 comparison:
+[info]  Relative L1: 0.00737243
+[info]  Relative L2: 0.00803388
+[info]  Cosine similarity: 0.999805
+[info]  RMSE: 0.00470412 | Max error: 0.230228
+Error after norm2 layer 1 comparison:
+[info]  Relative L1: 0.0145688
+[info]  Relative L2: 0.0138231
+[info]  Cosine similarity: 0.999839
+[info]  RMSE: 0.00877652 | Max error: 0.65625
+| NPU time mlp fc1: 28036473ns us                          |
+Error after mlp fc1 layer no gelu 1 comparison:
+[info]  Relative L1: 0.0040228
+[info]  Relative L2: 0.00423422
+[info]  Cosine similarity: 1.00042
+[info]  RMSE: 0.0094779 | Max error: 0.399899
+Error after mlp fc1 gelu layer 1 comparison:
+[info]  Relative L1: 0.0105375
+[info]  Relative L2: 0.0146012
+[info]  Cosine similarity: 0.99996
+[info]  RMSE: 0.00214953 | Max error: 0.375
+Error after mlp fc2 layer 1 comparison:
+[info]  Relative L1: 0.0116882
+[info]  Relative L2: 0.0098752
+[info]  Cosine similarity: 0.999911
+[info]  RMSE: 0.00386565 | Max error: 0.152614
+Error after mlp residual add layer 1 comparison:
+[info]  Relative L1: 0.0103685
+[info]  Relative L2: 0.0111478
+[info]  Cosine similarity: 0.999844
+[info]  RMSE: 0.00591056 | Max error: 0.265935
+Processing vision layer 2
+Error after norm1 layer 2 comparison:
+[info]  Relative L1: 0.0170003
+[info]  Relative L2: 0.0143224
+[info]  Cosine similarity: 0.999899
+[info]  RMSE: 0.00877582 | Max error: 0.359375
+| NPU time raw: 20836259ns us                              |
+Error after qkv mm layer 2 comparison:
+[info]  Relative L1: 0.0103599
+[info]  Relative L2: 0.00905191
+[info]  Cosine similarity: 1.00006
+[info]  RMSE: 0.0105566 | Max error: 0.254795
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 2:
+[info]  Relative L1: 0.00997001
+[info]  Relative L2: 0.0114478
+[info]  Cosine similarity: 0.999928
+[info]  RMSE: 0.0175968 | Max error: 0.78125
+[info]  Relative L1: 0.0110311
+[info]  Relative L2: 0.0132661
+[info]  Cosine similarity: 0.99988
+[info]  RMSE: 0.0168206 | Max error: 0.742188
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 2 comparison:
+[info]  Relative L1: 0.0200757
+[info]  Relative L2: 0.0181164
+[info]  Cosine similarity: 0.999804
+[info]  RMSE: 0.0040398 | Max error: 0.335938
+| NPU time o projection: 9953600ns us                      |
+Error after o projection layer 2 comparison:
+[info]  Relative L1: 0.0121457
+[info]  Relative L2: 0.0101238
+[info]  Cosine similarity: 0.999889
+[info]  RMSE: 0.0031541 | Max error: 0.133408
+Error after residual add layer 2 comparison:
+[info]  Relative L1: 0.010873
+[info]  Relative L2: 0.0114678
+[info]  Cosine similarity: 0.999826
+[info]  RMSE: 0.00549505 | Max error: 0.252112
+Error after norm2 layer 2 comparison:
+[info]  Relative L1: 0.0229824
+[info]  Relative L2: 0.0237967
+[info]  Cosine similarity: 0.99966
+[info]  RMSE: 0.0144159 | Max error: 0.445312
+| NPU time mlp fc1: 28064205ns us                          |
+Error after mlp fc1 layer no gelu 2 comparison:
+[info]  Relative L1: 0.00511749
+[info]  Relative L2: 0.00497445
+[info]  Cosine similarity: 1.00081
+[info]  RMSE: 0.0121058 | Max error: 1.7462
+Error after mlp fc1 gelu layer 2 comparison:
+[info]  Relative L1: 0.0145511
+[info]  Relative L2: 0.020888
+[info]  Cosine similarity: 0.999982
+[info]  RMSE: 0.00285595 | Max error: 1.67188
+Error after mlp fc2 layer 2 comparison:
+[info]  Relative L1: 0.0166691
+[info]  Relative L2: 0.0149884
+[info]  Cosine similarity: 0.99985
+[info]  RMSE: 0.00361328 | Max error: 0.939844
+Error after mlp residual add layer 2 comparison:
+[info]  Relative L1: 0.01201
+[info]  Relative L2: 0.0127568
+[info]  Cosine similarity: 0.999858
+[info]  RMSE: 0.00615345 | Max error: 1.01384
+Processing vision layer 3
+Error after norm1 layer 3 comparison:
+[info]  Relative L1: 0.0201228
+[info]  Relative L2: 0.0166446
+[info]  Cosine similarity: 0.999879
+[info]  RMSE: 0.0123168 | Max error: 2.03906
+| NPU time raw: 20837421ns us                              |
+Error after qkv mm layer 3 comparison:
+[info]  Relative L1: 0.0125937
+[info]  Relative L2: 0.0112216
+[info]  Cosine similarity: 1.00005
+[info]  RMSE: 0.0123448 | Max error: 0.838387
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 3:
+[info]  Relative L1: 0.0115778
+[info]  Relative L2: 0.012759
+[info]  Cosine similarity: 0.999903
+[info]  RMSE: 0.0183271 | Max error: 0.84375
+[info]  Relative L1: 0.0122273
+[info]  Relative L2: 0.0140925
+[info]  Cosine similarity: 0.999861
+[info]  RMSE: 0.0169056 | Max error: 0.835938
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 3 comparison:
+[info]  Relative L1: 0.0208879
+[info]  Relative L2: 0.0210551
+[info]  Cosine similarity: 0.99973
+[info]  RMSE: 0.00419053 | Max error: 0.628906
+| NPU time o projection: 9664431ns us                      |
+Error after o projection layer 3 comparison:
+[info]  Relative L1: 0.0140188
+[info]  Relative L2: 0.0132169
+[info]  Cosine similarity: 0.999884
+[info]  RMSE: 0.00276195 | Max error: 0.261555
+Error after residual add layer 3 comparison:
+[info]  Relative L1: 0.0129454
+[info]  Relative L2: 0.0135573
+[info]  Cosine similarity: 0.99983
+[info]  RMSE: 0.00634734 | Max error: 0.821544
+Error after norm2 layer 3 comparison:
+[info]  Relative L1: 0.0222516
+[info]  Relative L2: 0.0213948
+[info]  Cosine similarity: 0.999678
+[info]  RMSE: 0.0153456 | Max error: 3.75
+| NPU time mlp fc1: 28409516ns us                          |
+Error after mlp fc1 layer no gelu 3 comparison:
+[info]  Relative L1: 0.00450125
+[info]  Relative L2: 0.00488029
+[info]  Cosine similarity: 1.00067
+[info]  RMSE: 0.0130673 | Max error: 1.26346
+Error after mlp fc1 gelu layer 3 comparison:
+[info]  Relative L1: 0.0149635
+[info]  Relative L2: 0.0215108
+[info]  Cosine similarity: 0.999741
+[info]  RMSE: 0.00276493 | Max error: 1.38672
+Error after mlp fc2 layer 3 comparison:
+[info]  Relative L1: 0.0173524
+[info]  Relative L2: 0.0171962
+[info]  Cosine similarity: 0.999796
+[info]  RMSE: 0.00342847 | Max error: 0.871595
+Error after mlp residual add layer 3 comparison:
+[info]  Relative L1: 0.0135011
+[info]  Relative L2: 0.0142225
+[info]  Cosine similarity: 0.999862
+[info]  RMSE: 0.0066969 | Max error: 1.69509
+Processing vision layer 4
+Error after norm1 layer 4 comparison:
+[info]  Relative L1: 0.0208963
+[info]  Relative L2: 0.0177843
+[info]  Cosine similarity: 0.999864
+[info]  RMSE: 0.0133291 | Max error: 3.67188
+| NPU time raw: 20843653ns us                              |
+Error after qkv mm layer 4 comparison:
+[info]  Relative L1: 0.0121021
+[info]  Relative L2: 0.0105984
+[info]  Cosine similarity: 1.00009
+[info]  RMSE: 0.0120764 | Max error: 1.18388
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 4:
+[info]  Relative L1: 0.0110677
+[info]  Relative L2: 0.0121746
+[info]  Cosine similarity: 0.999911
+[info]  RMSE: 0.017752 | Max error: 1.28125
+[info]  Relative L1: 0.0118875
+[info]  Relative L2: 0.0138949
+[info]  Cosine similarity: 0.99984
+[info]  RMSE: 0.0177719 | Max error: 1.25
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 4 comparison:
+[info]  Relative L1: 0.0203087
+[info]  Relative L2: 0.0193135
+[info]  Cosine similarity: 0.999785
+[info]  RMSE: 0.00459599 | Max error: 0.546875
+| NPU time o projection: 10176124ns us                     |
+Error after o projection layer 4 comparison:
+[info]  Relative L1: 0.014733
+[info]  Relative L2: 0.0143273
+[info]  Cosine similarity: 0.999851
+[info]  RMSE: 0.00289421 | Max error: 0.146569
+Error after residual add layer 4 comparison:
+[info]  Relative L1: 0.0145651
+[info]  Relative L2: 0.0153408
+[info]  Cosine similarity: 0.999794
+[info]  RMSE: 0.00700602 | Max error: 1.6433
+Error after norm2 layer 4 comparison:
+[info]  Relative L1: 0.0242582
+[info]  Relative L2: 0.0244978
+[info]  Cosine similarity: 0.999627
+[info]  RMSE: 0.0190762 | Max error: 8.125
+| NPU time mlp fc1: 27617273ns us                          |
+Error after mlp fc1 layer no gelu 4 comparison:
+[info]  Relative L1: 0.0054036
+[info]  Relative L2: 0.00607003
+[info]  Cosine similarity: 1.00037
+[info]  RMSE: 0.0152403 | Max error: 1.81918
+Error after mlp fc1 gelu layer 4 comparison:
+[info]  Relative L1: 0.0173967
+[info]  Relative L2: 0.0239302
+[info]  Cosine similarity: 0.999769
+[info]  RMSE: 0.00310319 | Max error: 0.577148
+Error after mlp fc2 layer 4 comparison:
+[info]  Relative L1: 0.0190423
+[info]  Relative L2: 0.019231
+[info]  Cosine similarity: 0.999723
+[info]  RMSE: 0.00368174 | Max error: 0.35095
+Error after mlp residual add layer 4 comparison:
+[info]  Relative L1: 0.0138835
+[info]  Relative L2: 0.0146607
+[info]  Cosine similarity: 0.999871
+[info]  RMSE: 0.00701063 | Max error: 1.96225
+Processing vision layer 5
+Error after norm1 layer 5 comparison:
+[info]  Relative L1: 0.0200292
+[info]  Relative L2: 0.0175538
+[info]  Cosine similarity: 0.999919
+[info]  RMSE: 0.0153445 | Max error: 4.90625
+| NPU time raw: 20835658ns us                              |
+Error after qkv mm layer 5 comparison:
+[info]  Relative L1: 0.0119366
+[info]  Relative L2: 0.0108912
+[info]  Cosine similarity: 1.00005
+[info]  RMSE: 0.0132175 | Max error: 1.30808
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 5:
+[info]  Relative L1: 0.011078
+[info]  Relative L2: 0.0123845
+[info]  Cosine similarity: 0.99994
+[info]  RMSE: 0.0192813 | Max error: 1.30859
+[info]  Relative L1: 0.0115796
+[info]  Relative L2: 0.0138448
+[info]  Cosine similarity: 0.999781
+[info]  RMSE: 0.0186901 | Max error: 1.24219
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 5 comparison:
+[info]  Relative L1: 0.0189414
+[info]  Relative L2: 0.0198269
+[info]  Cosine similarity: 0.99978
+[info]  RMSE: 0.00548046 | Max error: 0.804688
+| NPU time o projection: 9577420ns us                      |
+Error after o projection layer 5 comparison:
+[info]  Relative L1: 0.0153532
+[info]  Relative L2: 0.0155428
+[info]  Cosine similarity: 0.999859
+[info]  RMSE: 0.00350087 | Max error: 0.173038
+Error after residual add layer 5 comparison:
+[info]  Relative L1: 0.0154366
+[info]  Relative L2: 0.0163995
+[info]  Cosine similarity: 0.999814
+[info]  RMSE: 0.00757393 | Max error: 1.96017
+Error after norm2 layer 5 comparison:
+[info]  Relative L1: 0.0235621
+[info]  Relative L2: 0.0236047
+[info]  Cosine similarity: 0.999779
+[info]  RMSE: 0.0197618 | Max error: 11.0625
+| NPU time mlp fc1: 27741344ns us                          |
+Error after mlp fc1 layer no gelu 5 comparison:
+[info]  Relative L1: 0.00555579
+[info]  Relative L2: 0.00622324
+[info]  Cosine similarity: 1.00033
+[info]  RMSE: 0.0150311 | Max error: 1.90566
+Error after mlp fc1 gelu layer 5 comparison:
+[info]  Relative L1: 0.0180053
+[info]  Relative L2: 0.0243461
+[info]  Cosine similarity: 0.999655
+[info]  RMSE: 0.00374827 | Max error: 0.835938
+Error after mlp fc2 layer 5 comparison:
+[info]  Relative L1: 0.0203348
+[info]  Relative L2: 0.0211144
+[info]  Cosine similarity: 0.999712
+[info]  RMSE: 0.00443818 | Max error: 0.379623
+Error after mlp residual add layer 5 comparison:
+[info]  Relative L1: 0.0154171
+[info]  Relative L2: 0.0163508
+[info]  Cosine similarity: 0.999792
+[info]  RMSE: 0.00777241 | Max error: 2.12955
+Processing vision layer 6
+Error after norm1 layer 6 comparison:
+[info]  Relative L1: 0.0223156
+[info]  Relative L2: 0.0222069
+[info]  Cosine similarity: 0.999822
+[info]  RMSE: 0.0197332 | Max error: 5.70312
+| NPU time raw: 20843964ns us                              |
+Error after qkv mm layer 6 comparison:
+[info]  Relative L1: 0.016008
+[info]  Relative L2: 0.0155113
+[info]  Cosine similarity: 1.00006
+[info]  RMSE: 0.0168783 | Max error: 1.69301
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 6:
+[info]  Relative L1: 0.0149007
+[info]  Relative L2: 0.0158468
+[info]  Cosine similarity: 0.999812
+[info]  RMSE: 0.0217978 | Max error: 1.6875
+[info]  Relative L1: 0.0154194
+[info]  Relative L2: 0.0171095
+[info]  Cosine similarity: 0.999819
+[info]  RMSE: 0.0202089 | Max error: 1.49219
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 6 comparison:
+[info]  Relative L1: 0.0199211
+[info]  Relative L2: 0.0209156
+[info]  Cosine similarity: 0.99969
+[info]  RMSE: 0.00672671 | Max error: 0.574219
+| NPU time o projection: 9851530ns us                      |
+Error after o projection layer 6 comparison:
+[info]  Relative L1: 0.0157725
+[info]  Relative L2: 0.0160994
+[info]  Cosine similarity: 0.999839
+[info]  RMSE: 0.00394623 | Max error: 0.322572
+Error after residual add layer 6 comparison:
+[info]  Relative L1: 0.0162762
+[info]  Relative L2: 0.0173338
+[info]  Cosine similarity: 0.999763
+[info]  RMSE: 0.00811301 | Max error: 1.97792
+Error after norm2 layer 6 comparison:
+[info]  Relative L1: 0.0236401
+[info]  Relative L2: 0.0239183
+[info]  Cosine similarity: 0.999788
+[info]  RMSE: 0.0204125 | Max error: 10.2266
+| NPU time mlp fc1: 27783142ns us                          |
+Error after mlp fc1 layer no gelu 6 comparison:
+[info]  Relative L1: 0.00613876
+[info]  Relative L2: 0.00715688
+[info]  Cosine similarity: 1.00019
+[info]  RMSE: 0.0160965 | Max error: 1.58674
+Error after mlp fc1 gelu layer 6 comparison:
+[info]  Relative L1: 0.0188186
+[info]  Relative L2: 0.0246124
+[info]  Cosine similarity: 0.999693
+[info]  RMSE: 0.0043468 | Max error: 1.05225
+Error after mlp fc2 layer 6 comparison:
+[info]  Relative L1: 0.0213975
+[info]  Relative L2: 0.022832
+[info]  Cosine similarity: 0.999719
+[info]  RMSE: 0.00505971 | Max error: 0.708033
+Error after mlp residual add layer 6 comparison:
+[info]  Relative L1: 0.0159062
+[info]  Relative L2: 0.0173923
+[info]  Cosine similarity: 0.999782
+[info]  RMSE: 0.007977 | Max error: 2.13668
+Processing vision layer 7
+Error after norm1 layer 7 comparison:
+[info]  Relative L1: 0.0232334
+[info]  Relative L2: 0.0233128
+[info]  Cosine similarity: 0.999834
+[info]  RMSE: 0.0209141 | Max error: 5.85156
+| NPU time raw: 20847280ns us                              |
+Error after qkv mm layer 7 comparison:
+[info]  Relative L1: 0.0150547
+[info]  Relative L2: 0.0155399
+[info]  Cosine similarity: 1.00003
+[info]  RMSE: 0.0178974 | Max error: 2.16095
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 7:
+[info]  Relative L1: 0.0144488
+[info]  Relative L2: 0.0166503
+[info]  Cosine similarity: 0.999764
+[info]  RMSE: 0.0239215 | Max error: 2.14062
+[info]  Relative L1: 0.0142457
+[info]  Relative L2: 0.016849
+[info]  Cosine similarity: 0.999776
+[info]  RMSE: 0.0216339 | Max error: 1.70703
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 7 comparison:
+[info]  Relative L1: 0.0201405
+[info]  Relative L2: 0.0238854
+[info]  Cosine similarity: 0.9996
+[info]  RMSE: 0.00819382 | Max error: 0.894531
+| NPU time o projection: 9850779ns us                      |
+Error after o projection layer 7 comparison:
+[info]  Relative L1: 0.0182619
+[info]  Relative L2: 0.019249
+[info]  Cosine similarity: 0.999855
+[info]  RMSE: 0.00483656 | Max error: 0.361408
+Error after residual add layer 7 comparison:
+[info]  Relative L1: 0.0173591
+[info]  Relative L2: 0.0190375
+[info]  Cosine similarity: 0.999731
+[info]  RMSE: 0.00872335 | Max error: 2.07739
+Error after norm2 layer 7 comparison:
+[info]  Relative L1: 0.0262312
+[info]  Relative L2: 0.0286478
+[info]  Cosine similarity: 0.999661
+[info]  RMSE: 0.0252359 | Max error: 9.64062
+| NPU time mlp fc1: 28144885ns us                          |
+Error after mlp fc1 layer no gelu 7 comparison:
+[info]  Relative L1: 0.00860969
+[info]  Relative L2: 0.0108627
+[info]  Cosine similarity: 1.00032
+[info]  RMSE: 0.0188049 | Max error: 2.48009
+Error after mlp fc1 gelu layer 7 comparison:
+[info]  Relative L1: 0.0205044
+[info]  Relative L2: 0.0297251
+[info]  Cosine similarity: 0.999546
+[info]  RMSE: 0.00541742 | Max error: 1.36621
+Error after mlp fc2 layer 7 comparison:
+[info]  Relative L1: 0.0227912
+[info]  Relative L2: 0.0243937
+[info]  Cosine similarity: 0.99974
+[info]  RMSE: 0.00615446 | Max error: 0.67324
+Error after mlp residual add layer 7 comparison:
+[info]  Relative L1: 0.0168386
+[info]  Relative L2: 0.0194092
+[info]  Cosine similarity: 0.99972
+[info]  RMSE: 0.00903187 | Max error: 2.25267
+Processing vision layer 8
+Error after norm1 layer 8 comparison:
+[info]  Relative L1: 0.0244744
+[info]  Relative L2: 0.026234
+[info]  Cosine similarity: 0.999731
+[info]  RMSE: 0.023323 | Max error: 5.76562
+| NPU time raw: 20842561ns us                              |
+Error after qkv mm layer 8 comparison:
+[info]  Relative L1: 0.0155488
+[info]  Relative L2: 0.0173426
+[info]  Cosine similarity: 1.00002
+[info]  RMSE: 0.0208524 | Max error: 2.69787
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 8:
+[info]  Relative L1: 0.0154396
+[info]  Relative L2: 0.0186181
+[info]  Cosine similarity: 0.999749
+[info]  RMSE: 0.0270548 | Max error: 2.72656
+[info]  Relative L1: 0.0143953
+[info]  Relative L2: 0.0183414
+[info]  Cosine similarity: 0.999742
+[info]  RMSE: 0.0258068 | Max error: 2.67578
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 8 comparison:
+[info]  Relative L1: 0.0211293
+[info]  Relative L2: 0.0256051
+[info]  Cosine similarity: 0.999563
+[info]  RMSE: 0.00873963 | Max error: 1.66406
+| NPU time o projection: 10563876ns us                     |
+Error after o projection layer 8 comparison:
+[info]  Relative L1: 0.0175474
+[info]  Relative L2: 0.0183046
+[info]  Cosine similarity: 0.999821
+[info]  RMSE: 0.00489085 | Max error: 0.462488
+Error after residual add layer 8 comparison:
+[info]  Relative L1: 0.0176529
+[info]  Relative L2: 0.020384
+[info]  Cosine similarity: 0.99969
+[info]  RMSE: 0.00938222 | Max error: 2.39194
+Error after norm2 layer 8 comparison:
+[info]  Relative L1: 0.027425
+[info]  Relative L2: 0.0310548
+[info]  Cosine similarity: 0.999632
+[info]  RMSE: 0.0276558 | Max error: 11.8438
+| NPU time mlp fc1: 27685479ns us                          |
+Error after mlp fc1 layer no gelu 8 comparison:
+[info]  Relative L1: 0.00971198
+[info]  Relative L2: 0.0129155
+[info]  Cosine similarity: 1.00037
+[info]  RMSE: 0.0210452 | Max error: 3.02582
+Error after mlp fc1 gelu layer 8 comparison:
+[info]  Relative L1: 0.0217774
+[info]  Relative L2: 0.0325379
+[info]  Cosine similarity: 0.999559
+[info]  RMSE: 0.00592223 | Max error: 2.17188
+Error after mlp fc2 layer 8 comparison:
+[info]  Relative L1: 0.0242153
+[info]  Relative L2: 0.0257255
+[info]  Cosine similarity: 0.999694
+[info]  RMSE: 0.00677041 | Max error: 0.881086
+Error after mlp residual add layer 8 comparison:
+[info]  Relative L1: 0.017476
+[info]  Relative L2: 0.0213489
+[info]  Cosine similarity: 0.999683
+[info]  RMSE: 0.00969675 | Max error: 3.034
+Processing vision layer 9
+Error after norm1 layer 9 comparison:
+[info]  Relative L1: 0.0276068
+[info]  Relative L2: 0.0315317
+[info]  Cosine similarity: 0.99962
+[info]  RMSE: 0.0295155 | Max error: 9.45117
+| NPU time raw: 20814217ns us                              |
+Error after qkv mm layer 9 comparison:
+[info]  Relative L1: 0.0206144
+[info]  Relative L2: 0.0245005
+[info]  Cosine similarity: 0.999871
+[info]  RMSE: 0.026765 | Max error: 4.35969
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 9:
+[info]  Relative L1: 0.0202101
+[info]  Relative L2: 0.0247096
+[info]  Cosine similarity: 0.999619
+[info]  RMSE: 0.0328534 | Max error: 4.4375
+[info]  Relative L1: 0.0191306
+[info]  Relative L2: 0.0244358
+[info]  Cosine similarity: 0.999648
+[info]  RMSE: 0.0296485 | Max error: 3.16016
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 9 comparison:
+[info]  Relative L1: 0.0217272
+[info]  Relative L2: 0.0266313
+[info]  Cosine similarity: 0.999534
+[info]  RMSE: 0.00904286 | Max error: 1.79688
+| NPU time o projection: 10050901ns us                     |
+Error after o projection layer 9 comparison:
+[info]  Relative L1: 0.0187055
+[info]  Relative L2: 0.0207863
+[info]  Cosine similarity: 0.999772
+[info]  RMSE: 0.00495484 | Max error: 1.1149
+Error after residual add layer 9 comparison:
+[info]  Relative L1: 0.0179109
+[info]  Relative L2: 0.0215428
+[info]  Cosine similarity: 0.999734
+[info]  RMSE: 0.00987735 | Max error: 3.13703
+Error after norm2 layer 9 comparison:
+[info]  Relative L1: 0.0293854
+[info]  Relative L2: 0.0347183
+[info]  Cosine similarity: 0.999486
+[info]  RMSE: 0.0324545 | Max error: 14.2188
+| NPU time mlp fc1: 27701088ns us                          |
+Error after mlp fc1 layer no gelu 9 comparison:
+[info]  Relative L1: 0.0098007
+[info]  Relative L2: 0.0138034
+[info]  Cosine similarity: 1.0003
+[info]  RMSE: 0.0240282 | Max error: 3.67066
+Error after mlp fc1 gelu layer 9 comparison:
+[info]  Relative L1: 0.0230845
+[info]  Relative L2: 0.0344979
+[info]  Cosine similarity: 0.999401
+[info]  RMSE: 0.00579127 | Max error: 1.83594
+Error after mlp fc2 layer 9 comparison:
+[info]  Relative L1: 0.0257094
+[info]  Relative L2: 0.0285102
+[info]  Cosine similarity: 0.999679
+[info]  RMSE: 0.00713591 | Max error: 0.710094
+Error after mlp residual add layer 9 comparison:
+[info]  Relative L1: 0.0179026
+[info]  Relative L2: 0.0226576
+[info]  Cosine similarity: 0.99967
+[info]  RMSE: 0.0104957 | Max error: 3.08833
+Processing vision layer 10
+Error after norm1 layer 10 comparison:
+[info]  Relative L1: 0.0288155
+[info]  Relative L2: 0.0323814
+[info]  Cosine similarity: 0.999574
+[info]  RMSE: 0.0308364 | Max error: 9.87598
+| NPU time raw: 20865243ns us                              |
+Error after qkv mm layer 10 comparison:
+[info]  Relative L1: 0.0213043
+[info]  Relative L2: 0.0259547
+[info]  Cosine similarity: 0.999834
+[info]  RMSE: 0.0283238 | Max error: 4.3915
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 10:
+[info]  Relative L1: 0.0204821
+[info]  Relative L2: 0.0255407
+[info]  Cosine similarity: 0.999552
+[info]  RMSE: 0.0347238 | Max error: 4.28906
+[info]  Relative L1: 0.0200377
+[info]  Relative L2: 0.0265725
+[info]  Cosine similarity: 0.999588
+[info]  RMSE: 0.0316673 | Max error: 4.17969
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 10 comparison:
+[info]  Relative L1: 0.0235222
+[info]  Relative L2: 0.0310216
+[info]  Cosine similarity: 0.999474
+[info]  RMSE: 0.00945537 | Max error: 1.71875
+| NPU time o projection: 10198796ns us                     |
+Error after o projection layer 10 comparison:
+[info]  Relative L1: 0.0207739
+[info]  Relative L2: 0.0214909
+[info]  Cosine similarity: 0.99981
+[info]  RMSE: 0.00560049 | Max error: 0.882826
+Error after residual add layer 10 comparison:
+[info]  Relative L1: 0.0186442
+[info]  Relative L2: 0.0227795
+[info]  Cosine similarity: 0.999712
+[info]  RMSE: 0.0108769 | Max error: 3.33653
+Error after norm2 layer 10 comparison:
+[info]  Relative L1: 0.0312802
+[info]  Relative L2: 0.0373541
+[info]  Cosine similarity: 0.999428
+[info]  RMSE: 0.0354913 | Max error: 9.90625
+| NPU time mlp fc1: 27707109ns us                          |
+Error after mlp fc1 layer no gelu 10 comparison:
+[info]  Relative L1: 0.010533
+[info]  Relative L2: 0.0160048
+[info]  Cosine similarity: 1.00021
+[info]  RMSE: 0.0288226 | Max error: 10.1732
+Error after mlp fc1 gelu layer 10 comparison:
+[info]  Relative L1: 0.0249041
+[info]  Relative L2: 0.0510581
+[info]  Cosine similarity: 0.999031
+[info]  RMSE: 0.00979143 | Max error: 4
+Error after mlp fc2 layer 10 comparison:
+[info]  Relative L1: 0.029972
+[info]  Relative L2: 0.0666805
+[info]  Cosine similarity: 0.997868
+[info]  RMSE: 0.0438272 | Max error: 28.6408
+Error after mlp residual add layer 10 comparison:
+[info]  Relative L1: 0.020515
+[info]  Relative L2: 0.0581844
+[info]  Cosine similarity: 0.998331
+[info]  RMSE: 0.0455565 | Max error: 29.0945
+Processing vision layer 11
+Error after norm1 layer 11 comparison:
+[info]  Relative L1: 0.0323981
+[info]  Relative L2: 0.0399155
+[info]  Cosine similarity: 0.999319
+[info]  RMSE: 0.0396202 | Max error: 9.34375
+| NPU time raw: 20882445ns us                              |
+Error after qkv mm layer 11 comparison:
+[info]  Relative L1: 0.0252382
+[info]  Relative L2: 0.0326083
+[info]  Cosine similarity: 0.999677
+[info]  RMSE: 0.0347254 | Max error: 4.368
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 11:
+[info]  Relative L1: 0.0242801
+[info]  Relative L2: 0.0313811
+[info]  Cosine similarity: 0.99944
+[info]  RMSE: 0.0417608 | Max error: 4.41016
+[info]  Relative L1: 0.0233696
+[info]  Relative L2: 0.0331806
+[info]  Cosine similarity: 0.999448
+[info]  RMSE: 0.0383341 | Max error: 3.93555
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 11 comparison:
+[info]  Relative L1: 0.0277256
+[info]  Relative L2: 0.0368185
+[info]  Cosine similarity: 0.999338
+[info]  RMSE: 0.0102668 | Max error: 2.646
+| NPU time o projection: 9629877ns us                      |
+Error after o projection layer 11 comparison:
+[info]  Relative L1: 0.0218853
+[info]  Relative L2: 0.0211337
+[info]  Cosine similarity: 0.999812
+[info]  RMSE: 0.00570006 | Max error: 0.693736
+Error after residual add layer 11 comparison:
+[info]  Relative L1: 0.0208174
+[info]  Relative L2: 0.0573806
+[info]  Cosine similarity: 0.998372
+[info]  RMSE: 0.0457964 | Max error: 29.1627
+Error after norm2 layer 11 comparison:
+[info]  Relative L1: 0.0343865
+[info]  Relative L2: 0.0569124
+[info]  Cosine similarity: 0.99852
+[info]  RMSE: 0.0624883 | Max error: 52.25
+| NPU time mlp fc1: 27643151ns us                          |
+Error after mlp fc1 layer no gelu 11 comparison:
+[info]  Relative L1: 0.0101045
+[info]  Relative L2: 0.022858
+[info]  Cosine similarity: 1.00002
+[info]  RMSE: 0.0474452 | Max error: 42.5748
+Error after mlp fc1 gelu layer 11 comparison:
+[info]  Relative L1: 0.0263537
+[info]  Relative L2: 0.111571
+[info]  Cosine similarity: 0.995963
+[info]  RMSE: 0.0213306 | Max error: 23
+Error after mlp fc2 layer 11 comparison:
+[info]  Relative L1: 0.0296467
+[info]  Relative L2: 0.11998
+[info]  Cosine similarity: 0.99286
+[info]  RMSE: 0.0559259 | Max error: 44.5514
+Error after mlp residual add layer 11 comparison:
+[info]  Relative L1: 0.0226454
+[info]  Relative L2: 0.0810041
+[info]  Cosine similarity: 0.996724
+[info]  RMSE: 0.0902249 | Max error: 66.0306
+Processing vision layer 12
+Error after norm1 layer 12 comparison:
+[info]  Relative L1: 0.0338486
+[info]  Relative L2: 0.0461453
+[info]  Cosine similarity: 0.999041
+[info]  RMSE: 0.0498507 | Max error: 21.0156
+| NPU time raw: 20779974ns us                              |
+Error after qkv mm layer 12 comparison:
+[info]  Relative L1: 0.0267984
+[info]  Relative L2: 0.0385428
+[info]  Cosine similarity: 0.999469
+[info]  RMSE: 0.0437665 | Max error: 5.66128
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 12:
+[info]  Relative L1: 0.0258638
+[info]  Relative L2: 0.0378601
+[info]  Cosine similarity: 0.99926
+[info]  RMSE: 0.0540255 | Max error: 5.64062
+[info]  Relative L1: 0.0249131
+[info]  Relative L2: 0.0380924
+[info]  Cosine similarity: 0.999232
+[info]  RMSE: 0.0462259 | Max error: 4.82812
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 12 comparison:
+[info]  Relative L1: 0.0305251
+[info]  Relative L2: 0.0530326
+[info]  Cosine similarity: 0.998498
+[info]  RMSE: 0.0168291 | Max error: 3.97754
+| NPU time o projection: 10416381ns us                     |
+Error after o projection layer 12 comparison:
+[info]  Relative L1: 0.02892
+[info]  Relative L2: 0.04863
+[info]  Cosine similarity: 0.998851
+[info]  RMSE: 0.0113469 | Max error: 2.96123
+Error after residual add layer 12 comparison:
+[info]  Relative L1: 0.0248345
+[info]  Relative L2: 0.0808019
+[info]  Cosine similarity: 0.996791
+[info]  RMSE: 0.0907029 | Max error: 66.0784
+Error after norm2 layer 12 comparison:
+[info]  Relative L1: 0.0385654
+[info]  Relative L2: 0.0579557
+[info]  Cosine similarity: 0.998429
+[info]  RMSE: 0.0612786 | Max error: 19.7656
+| NPU time mlp fc1: 28702242ns us                          |
+Error after mlp fc1 layer no gelu 12 comparison:
+[info]  Relative L1: 0.0124289
+[info]  Relative L2: 0.02247
+[info]  Cosine similarity: 1.00004
+[info]  RMSE: 0.0428235 | Max error: 10.3398
+Error after mlp fc1 gelu layer 12 comparison:
+[info]  Relative L1: 0.0312362
+[info]  Relative L2: 0.0656613
+[info]  Cosine similarity: 0.997906
+[info]  RMSE: 0.0104379 | Max error: 4.84375
+Error after mlp fc2 layer 12 comparison:
+[info]  Relative L1: 0.0364565
+[info]  Relative L2: 0.0642394
+[info]  Cosine similarity: 0.998028
+[info]  RMSE: 0.0162259 | Max error: 7.23803
+Error after mlp residual add layer 12 comparison:
+[info]  Relative L1: 0.0274618
+[info]  Relative L2: 0.0791911
+[info]  Cosine similarity: 0.996905
+[info]  RMSE: 0.0906266 | Max error: 65.5596
+Processing vision layer 13
+Error after norm1 layer 13 comparison:
+[info]  Relative L1: 0.0407037
+[info]  Relative L2: 0.0603324
+[info]  Cosine similarity: 0.998332
+[info]  RMSE: 0.0686786 | Max error: 18.6523
+| NPU time raw: 20851878ns us                              |
+Error after qkv mm layer 13 comparison:
+[info]  Relative L1: 0.0339804
+[info]  Relative L2: 0.0549923
+[info]  Cosine similarity: 0.998834
+[info]  RMSE: 0.0635526 | Max error: 5.71608
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 13:
+[info]  Relative L1: 0.0328292
+[info]  Relative L2: 0.0532292
+[info]  Cosine similarity: 0.998519
+[info]  RMSE: 0.0756052 | Max error: 5.46875
+[info]  Relative L1: 0.0323437
+[info]  Relative L2: 0.0552921
+[info]  Cosine similarity: 0.998458
+[info]  RMSE: 0.0684362 | Max error: 5.875
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 13 comparison:
+[info]  Relative L1: 0.0425214
+[info]  Relative L2: 0.0813949
+[info]  Cosine similarity: 0.996571
+[info]  RMSE: 0.0251908 | Max error: 2.40234
+| NPU time o projection: 9738318ns us                      |
+Error after o projection layer 13 comparison:
+[info]  Relative L1: 0.0324081
+[info]  Relative L2: 0.0570078
+[info]  Cosine similarity: 0.998371
+[info]  RMSE: 0.0148075 | Max error: 1.38261
+Error after residual add layer 13 comparison:
+[info]  Relative L1: 0.0291968
+[info]  Relative L2: 0.0784267
+[info]  Cosine similarity: 0.997062
+[info]  RMSE: 0.0915327 | Max error: 65.5846
+Error after norm2 layer 13 comparison:
+[info]  Relative L1: 0.0435061
+[info]  Relative L2: 0.0686574
+[info]  Cosine similarity: 0.997799
+[info]  RMSE: 0.0752257 | Max error: 21.1406
+| NPU time mlp fc1: 27744579ns us                          |
+Error after mlp fc1 layer no gelu 13 comparison:
+[info]  Relative L1: 0.0164369
+[info]  Relative L2: 0.0315673
+[info]  Cosine similarity: 0.999918
+[info]  RMSE: 0.0558532 | Max error: 13.7863
+Error after mlp fc1 gelu layer 13 comparison:
+[info]  Relative L1: 0.0377746
+[info]  Relative L2: 0.081344
+[info]  Cosine similarity: 0.997068
+[info]  RMSE: 0.0162526 | Max error: 9.1875
+Error after mlp fc2 layer 13 comparison:
+[info]  Relative L1: 0.0403048
+[info]  Relative L2: 0.0743142
+[info]  Cosine similarity: 0.997285
+[info]  RMSE: 0.0243409 | Max error: 10.4082
+Error after mlp residual add layer 13 comparison:
+[info]  Relative L1: 0.0332599
+[info]  Relative L2: 0.0777681
+[info]  Cosine similarity: 0.996996
+[info]  RMSE: 0.0948672 | Max error: 64.9553
+Processing vision layer 14
+Error after norm1 layer 14 comparison:
+[info]  Relative L1: 0.0467109
+[info]  Relative L2: 0.0748256
+[info]  Cosine similarity: 0.997351
+[info]  RMSE: 0.0865334 | Max error: 18.4609
+| NPU time raw: 20810140ns us                              |
+Error after qkv mm layer 14 comparison:
+[info]  Relative L1: 0.0390513
+[info]  Relative L2: 0.0653322
+[info]  Cosine similarity: 0.99821
+[info]  RMSE: 0.0728199 | Max error: 6.61315
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 14:
+[info]  Relative L1: 0.0367589
+[info]  Relative L2: 0.060671
+[info]  Cosine similarity: 0.998177
+[info]  RMSE: 0.0844315 | Max error: 6.08008
+[info]  Relative L1: 0.0381688
+[info]  Relative L2: 0.0688911
+[info]  Cosine similarity: 0.997666
+[info]  RMSE: 0.0783836 | Max error: 6.625
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 14 comparison:
+[info]  Relative L1: 0.0437209
+[info]  Relative L2: 0.0755222
+[info]  Cosine similarity: 0.99706
+[info]  RMSE: 0.0214773 | Max error: 2.15283
+| NPU time o projection: 10636941ns us                     |
+Error after o projection layer 14 comparison:
+[info]  Relative L1: 0.0391124
+[info]  Relative L2: 0.062238
+[info]  Cosine similarity: 0.998098
+[info]  RMSE: 0.0135282 | Max error: 1.45284
+Error after residual add layer 14 comparison:
+[info]  Relative L1: 0.0346091
+[info]  Relative L2: 0.0775326
+[info]  Cosine similarity: 0.997073
+[info]  RMSE: 0.0961604 | Max error: 64.9107
+Error after norm2 layer 14 comparison:
+[info]  Relative L1: 0.0427552
+[info]  Relative L2: 0.0736291
+[info]  Cosine similarity: 0.997281
+[info]  RMSE: 0.205926 | Max error: 48.1533
+| NPU time mlp fc1: 28148671ns us                          |
+Error after mlp fc1 layer no gelu 14 comparison:
+[info]  Relative L1: 0.0134058
+[info]  Relative L2: 0.0269085
+[info]  Cosine similarity: 0.999882
+[info]  RMSE: 0.129825 | Max error: 14.8011
+Error after mlp fc1 gelu layer 14 comparison:
+[info]  Relative L1: 0.0696711
+[info]  Relative L2: 0.0956979
+[info]  Cosine similarity: 0.995386
+[info]  RMSE: 0.0149019 | Max error: 10.6332
+Error after mlp fc2 layer 14 comparison:
+[info]  Relative L1: 0.0447786
+[info]  Relative L2: 0.0787987
+[info]  Cosine similarity: 0.997057
+[info]  RMSE: 0.0205199 | Max error: 12.9412
+Error after mlp residual add layer 14 comparison:
+[info]  Relative L1: 0.0366558
+[info]  Relative L2: 0.0795498
+[info]  Cosine similarity: 0.996877
+[info]  RMSE: 0.105166 | Max error: 70.5749
+Processing vision layer 15
+Error after norm1 layer 15 comparison:
+[info]  Relative L1: 0.049009
+[info]  Relative L2: 0.0792234
+[info]  Cosine similarity: 0.997025
+[info]  RMSE: 0.0930974 | Max error: 18.4688
+| NPU time raw: 20839545ns us                              |
+Error after qkv mm layer 15 comparison:
+[info]  Relative L1: 0.0409526
+[info]  Relative L2: 0.0679228
+[info]  Cosine similarity: 0.998044
+[info]  RMSE: 0.0741985 | Max error: 6.89408
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 15:
+[info]  Relative L1: 0.0375901
+[info]  Relative L2: 0.0609184
+[info]  Cosine similarity: 0.998217
+[info]  RMSE: 0.0836818 | Max error: 5.54688
+[info]  Relative L1: 0.0407658
+[info]  Relative L2: 0.073859
+[info]  Cosine similarity: 0.997332
+[info]  RMSE: 0.0802865 | Max error: 6.89062
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 15 comparison:
+[info]  Relative L1: 0.0433854
+[info]  Relative L2: 0.083793
+[info]  Cosine similarity: 0.996477
+[info]  RMSE: 0.0200742 | Max error: 2.59375
+| NPU time o projection: 9757546ns us                      |
+Error after o projection layer 15 comparison:
+[info]  Relative L1: 0.0309241
+[info]  Relative L2: 0.0549957
+[info]  Cosine similarity: 0.998521
+[info]  RMSE: 0.012158 | Max error: 0.978776
+Error after residual add layer 15 comparison:
+[info]  Relative L1: 0.0368934
+[info]  Relative L2: 0.079678
+[info]  Cosine similarity: 0.996879
+[info]  RMSE: 0.105384 | Max error: 70.5644
+Error after norm2 layer 15 comparison:
+[info]  Relative L1: 0.0427232
+[info]  Relative L2: 0.0775007
+[info]  Cosine similarity: 0.997114
+[info]  RMSE: 0.335208 | Max error: 98.75
+| NPU time mlp fc1: 28065326ns us                          |
+Error after mlp fc1 layer no gelu 15 comparison:
+[info]  Relative L1: 0.0132397
+[info]  Relative L2: 0.027889
+[info]  Cosine similarity: 0.999998
+[info]  RMSE: 0.215981 | Max error: 26.6461
+Error after mlp fc1 gelu layer 15 comparison:
+[info]  Relative L1: 0.0834963
+[info]  Relative L2: 0.128084
+[info]  Cosine similarity: 0.991848
+[info]  RMSE: 0.0235002 | Max error: 15.75
+Error after mlp fc2 layer 15 comparison:
+[info]  Relative L1: 0.0447867
+[info]  Relative L2: 0.114026
+[info]  Cosine similarity: 0.993556
+[info]  RMSE: 0.0367692 | Max error: 19.1043
+Error after mlp residual add layer 15 comparison:
+[info]  Relative L1: 0.0399766
+[info]  Relative L2: 0.087925
+[info]  Cosine similarity: 0.99622
+[info]  RMSE: 0.126671 | Max error: 89.6687
+Processing vision layer 16
+Error after norm1 layer 16 comparison:
+[info]  Relative L1: 0.0528679
+[info]  Relative L2: 0.0893206
+[info]  Cosine similarity: 0.99613
+[info]  RMSE: 0.113959 | Max error: 23.3125
+| NPU time raw: 20861305ns us                              |
+Error after qkv mm layer 16 comparison:
+[info]  Relative L1: 0.0450303
+[info]  Relative L2: 0.0760732
+[info]  Cosine similarity: 0.99771
+[info]  RMSE: 0.0874413 | Max error: 9.72967
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 16:
+[info]  Relative L1: 0.0416781
+[info]  Relative L2: 0.0683772
+[info]  Cosine similarity: 0.997811
+[info]  RMSE: 0.097939 | Max error: 9.5
+[info]  Relative L1: 0.0441273
+[info]  Relative L2: 0.0812102
+[info]  Cosine similarity: 0.996778
+[info]  RMSE: 0.0916662 | Max error: 6.125
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 16 comparison:
+[info]  Relative L1: 0.0501669
+[info]  Relative L2: 0.109016
+[info]  Cosine similarity: 0.993985
+[info]  RMSE: 0.0302095 | Max error: 3.51367
+| NPU time o projection: 9852311ns us                      |
+Error after o projection layer 16 comparison:
+[info]  Relative L1: 0.0375516
+[info]  Relative L2: 0.0755768
+[info]  Cosine similarity: 0.997188
+[info]  RMSE: 0.018766 | Max error: 1.19781
+Error after residual add layer 16 comparison:
+[info]  Relative L1: 0.040636
+[info]  Relative L2: 0.0879344
+[info]  Cosine similarity: 0.996208
+[info]  RMSE: 0.127836 | Max error: 89.731
+Error after norm2 layer 16 comparison:
+[info]  Relative L1: 0.044691
+[info]  Relative L2: 0.082357
+[info]  Cosine similarity: 0.996608
+[info]  RMSE: 0.434987 | Max error: 101.75
+| NPU time mlp fc1: 27683486ns us                          |
+Error after mlp fc1 layer no gelu 16 comparison:
+[info]  Relative L1: 0.0136943
+[info]  Relative L2: 0.0290639
+[info]  Cosine similarity: 0.9998
+[info]  RMSE: 0.277217 | Max error: 16.4714
+Error after mlp fc1 gelu layer 16 comparison:
+[info]  Relative L1: 0.0919764
+[info]  Relative L2: 0.121643
+[info]  Cosine similarity: 0.992568
+[info]  RMSE: 0.0206331 | Max error: 10.7207
+Error after mlp fc2 layer 16 comparison:
+[info]  Relative L1: 0.0463383
+[info]  Relative L2: 0.0799147
+[info]  Cosine similarity: 0.996873
+[info]  RMSE: 0.0237794 | Max error: 2.67472
+Error after mlp residual add layer 16 comparison:
+[info]  Relative L1: 0.0434395
+[info]  Relative L2: 0.0882069
+[info]  Cosine similarity: 0.996175
+[info]  RMSE: 0.131211 | Max error: 89.6995
+Processing vision layer 17
+Error after norm1 layer 17 comparison:
+[info]  Relative L1: 0.0557506
+[info]  Relative L2: 0.0961598
+[info]  Cosine similarity: 0.995513
+[info]  RMSE: 0.127831 | Max error: 23.168
+| NPU time raw: 20845646ns us                              |
+Error after qkv mm layer 17 comparison:
+[info]  Relative L1: 0.047575
+[info]  Relative L2: 0.0834571
+[info]  Cosine similarity: 0.997131
+[info]  RMSE: 0.0972787 | Max error: 6.88741
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 17:
+[info]  Relative L1: 0.0434386
+[info]  Relative L2: 0.0739483
+[info]  Cosine similarity: 0.997375
+[info]  RMSE: 0.105319 | Max error: 5.96875
+[info]  Relative L1: 0.046996
+[info]  Relative L2: 0.0894914
+[info]  Cosine similarity: 0.996046
+[info]  RMSE: 0.102536 | Max error: 6.65625
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 17 comparison:
+[info]  Relative L1: 0.0481834
+[info]  Relative L2: 0.120962
+[info]  Cosine similarity: 0.992592
+[info]  RMSE: 0.0442884 | Max error: 8.07812
+| NPU time o projection: 9613457ns us                      |
+Error after o projection layer 17 comparison:
+[info]  Relative L1: 0.0370786
+[info]  Relative L2: 0.0725704
+[info]  Cosine similarity: 0.997462
+[info]  RMSE: 0.0327219 | Max error: 6.26216
+Error after residual add layer 17 comparison:
+[info]  Relative L1: 0.0439895
+[info]  Relative L2: 0.0854391
+[info]  Cosine similarity: 0.996484
+[info]  RMSE: 0.136373 | Max error: 89.7722
+Error after norm2 layer 17 comparison:
+[info]  Relative L1: 0.0424224
+[info]  Relative L2: 0.0821975
+[info]  Cosine similarity: 0.996663
+[info]  RMSE: 0.486192 | Max error: 114.812
+| NPU time mlp fc1: 27678516ns us                          |
+Error after mlp fc1 layer no gelu 17 comparison:
+[info]  Relative L1: 0.0141361
+[info]  Relative L2: 0.0320959
+[info]  Cosine similarity: 0.999674
+[info]  RMSE: 0.313754 | Max error: 25.1688
+Error after mlp fc1 gelu layer 17 comparison:
+[info]  Relative L1: 0.0919388
+[info]  Relative L2: 0.131843
+[info]  Cosine similarity: 0.991315
+[info]  RMSE: 0.0245457 | Max error: 10.7732
+Error after mlp fc2 layer 17 comparison:
+[info]  Relative L1: 0.0412413
+[info]  Relative L2: 0.0773295
+[info]  Cosine similarity: 0.997072
+[info]  RMSE: 0.0296382 | Max error: 3.90455
+Error after mlp residual add layer 17 comparison:
+[info]  Relative L1: 0.0457311
+[info]  Relative L2: 0.0858378
+[info]  Cosine similarity: 0.996465
+[info]  RMSE: 0.140671 | Max error: 89.5348
+Processing vision layer 18
+Error after norm1 layer 18 comparison:
+[info]  Relative L1: 0.0541196
+[info]  Relative L2: 0.0940197
+[info]  Cosine similarity: 0.99572
+[info]  RMSE: 0.118991 | Max error: 20.5
+| NPU time raw: 20823064ns us                              |
+Error after qkv mm layer 18 comparison:
+[info]  Relative L1: 0.0457087
+[info]  Relative L2: 0.0781459
+[info]  Cosine similarity: 0.997548
+[info]  RMSE: 0.0907413 | Max error: 7.3313
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 18:
+[info]  Relative L1: 0.041088
+[info]  Relative L2: 0.0663939
+[info]  Cosine similarity: 0.998003
+[info]  RMSE: 0.0981575 | Max error: 6.90625
+[info]  Relative L1: 0.0454322
+[info]  Relative L2: 0.0859837
+[info]  Cosine similarity: 0.996406
+[info]  RMSE: 0.0929301 | Max error: 5.28125
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 18 comparison:
+[info]  Relative L1: 0.0403806
+[info]  Relative L2: 0.079614
+[info]  Cosine similarity: 0.996724
+[info]  RMSE: 0.0254457 | Max error: 4.1582
+| NPU time o projection: 9751573ns us                      |
+Error after o projection layer 18 comparison:
+[info]  Relative L1: 0.0219366
+[info]  Relative L2: 0.0352217
+[info]  Cosine similarity: 0.999459
+[info]  RMSE: 0.0177897 | Max error: 3.98728
+Error after residual add layer 18 comparison:
+[info]  Relative L1: 0.0459285
+[info]  Relative L2: 0.0895396
+[info]  Cosine similarity: 0.996136
+[info]  RMSE: 0.141959 | Max error: 89.5594
+Error after norm2 layer 18 comparison:
+[info]  Relative L1: 0.0437857
+[info]  Relative L2: 0.0857931
+[info]  Cosine similarity: 0.996405
+[info]  RMSE: 0.779389 | Max error: 172.5
+| NPU time mlp fc1: 28075305ns us                          |
+Error after mlp fc1 layer no gelu 18 comparison:
+[info]  Relative L1: 0.0144913
+[info]  Relative L2: 0.0343207
+[info]  Cosine similarity: 0.999892
+[info]  RMSE: 0.513779 | Max error: 34.0377
+Error after mlp fc1 gelu layer 18 comparison:
+[info]  Relative L1: 0.0985199
+[info]  Relative L2: 0.132717
+[info]  Cosine similarity: 0.991193
+[info]  RMSE: 0.0276962 | Max error: 15.3516
+Error after mlp fc2 layer 18 comparison:
+[info]  Relative L1: 0.042438
+[info]  Relative L2: 0.0766933
+[info]  Cosine similarity: 0.997137
+[info]  RMSE: 0.0346432 | Max error: 3.59367
+Error after mlp residual add layer 18 comparison:
+[info]  Relative L1: 0.0493896
+[info]  Relative L2: 0.0913408
+[info]  Cosine similarity: 0.995906
+[info]  RMSE: 0.147804 | Max error: 88.8143
+Processing vision layer 19
+Error after norm1 layer 19 comparison:
+[info]  Relative L1: 0.0592203
+[info]  Relative L2: 0.108561
+[info]  Cosine similarity: 0.994257
+[info]  RMSE: 0.143056 | Max error: 24.9531
+| NPU time raw: 20782028ns us                              |
+Error after qkv mm layer 19 comparison:
+[info]  Relative L1: 0.0510142
+[info]  Relative L2: 0.0911265
+[info]  Cosine similarity: 0.996369
+[info]  RMSE: 0.103369 | Max error: 8.75128
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 19:
+[info]  Relative L1: 0.0461758
+[info]  Relative L2: 0.0787933
+[info]  Cosine similarity: 0.997068
+[info]  RMSE: 0.10952 | Max error: 8.375
+[info]  Relative L1: 0.0516469
+[info]  Relative L2: 0.0991425
+[info]  Cosine similarity: 0.995272
+[info]  RMSE: 0.105982 | Max error: 6.19531
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 19 comparison:
+[info]  Relative L1: 0.0465293
+[info]  Relative L2: 0.0885604
+[info]  Cosine similarity: 0.996075
+[info]  RMSE: 0.0273253 | Max error: 3.16406
+| NPU time o projection: 10196953ns us                     |
+Error after o projection layer 19 comparison:
+[info]  Relative L1: 0.0247757
+[info]  Relative L2: 0.0434601
+[info]  Cosine similarity: 0.999084
+[info]  RMSE: 0.0184812 | Max error: 3.15609
+Error after residual add layer 19 comparison:
+[info]  Relative L1: 0.047707
+[info]  Relative L2: 0.0909555
+[info]  Cosine similarity: 0.995992
+[info]  RMSE: 0.14862 | Max error: 88.7074
+Error after norm2 layer 19 comparison:
+[info]  Relative L1: 0.0458417
+[info]  Relative L2: 0.0916461
+[info]  Cosine similarity: 0.995748
+[info]  RMSE: 1.00388 | Max error: 242.938
+| NPU time mlp fc1: 27617022ns us                          |
+Error after mlp fc1 layer no gelu 19 comparison:
+[info]  Relative L1: 0.0152656
+[info]  Relative L2: 0.0362511
+[info]  Cosine similarity: 0.999557
+[info]  RMSE: 0.662137 | Max error: 33.8378
+Error after mlp fc1 gelu layer 19 comparison:
+[info]  Relative L1: 0.100872
+[info]  Relative L2: 0.150926
+[info]  Cosine similarity: 0.988589
+[info]  RMSE: 0.0349296 | Max error: 23.25
+Error after mlp fc2 layer 19 comparison:
+[info]  Relative L1: 0.041856
+[info]  Relative L2: 0.079728
+[info]  Cosine similarity: 0.996953
+[info]  RMSE: 0.041841 | Max error: 4.40074
+Error after mlp residual add layer 19 comparison:
+[info]  Relative L1: 0.0515451
+[info]  Relative L2: 0.0935513
+[info]  Cosine similarity: 0.995735
+[info]  RMSE: 0.158658 | Max error: 91.1654
+Processing vision layer 20
+Error after norm1 layer 20 comparison:
+[info]  Relative L1: 0.0618889
+[info]  Relative L2: 0.114284
+[info]  Cosine similarity: 0.993563
+[info]  RMSE: 0.154963 | Max error: 26.5898
+| NPU time raw: 20819328ns us                              |
+Error after qkv mm layer 20 comparison:
+[info]  Relative L1: 0.0532536
+[info]  Relative L2: 0.0975941
+[info]  Cosine similarity: 0.99595
+[info]  RMSE: 0.116288 | Max error: 10.4066
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 20:
+[info]  Relative L1: 0.0489851
+[info]  Relative L2: 0.0850905
+[info]  Cosine similarity: 0.996584
+[info]  RMSE: 0.120942 | Max error: 8.04688
+[info]  Relative L1: 0.0526916
+[info]  Relative L2: 0.103112
+[info]  Cosine similarity: 0.994788
+[info]  RMSE: 0.118692 | Max error: 10.4023
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 20 comparison:
+[info]  Relative L1: 0.0508611
+[info]  Relative L2: 0.112057
+[info]  Cosine similarity: 0.993686
+[info]  RMSE: 0.0438604 | Max error: 4.78906
+| NPU time o projection: 9614019ns us                      |
+Error after o projection layer 20 comparison:
+[info]  Relative L1: 0.031696
+[info]  Relative L2: 0.0631649
+[info]  Cosine similarity: 0.99807
+[info]  RMSE: 0.0319501 | Max error: 3.75607
+Error after residual add layer 20 comparison:
+[info]  Relative L1: 0.0496274
+[info]  Relative L2: 0.0932492
+[info]  Cosine similarity: 0.9958
+[info]  RMSE: 0.162421 | Max error: 91.0257
+Error after norm2 layer 20 comparison:
+[info]  Relative L1: 0.0472196
+[info]  Relative L2: 0.0948816
+[info]  Cosine similarity: 0.995539
+[info]  RMSE: 1.14517 | Max error: 276.625
+| NPU time mlp fc1: 27607554ns us                          |
+Error after mlp fc1 layer no gelu 20 comparison:
+[info]  Relative L1: 0.0153755
+[info]  Relative L2: 0.0368298
+[info]  Cosine similarity: 0.999487
+[info]  RMSE: 0.73968 | Max error: 37.127
+Error after mlp fc1 gelu layer 20 comparison:
+[info]  Relative L1: 0.111041
+[info]  Relative L2: 0.155853
+[info]  Cosine similarity: 0.987845
+[info]  RMSE: 0.0370123 | Max error: 16.625
+Error after mlp fc2 layer 20 comparison:
+[info]  Relative L1: 0.0398098
+[info]  Relative L2: 0.0730243
+[info]  Cosine similarity: 0.997389
+[info]  RMSE: 0.0437554 | Max error: 6.15374
+Error after mlp residual add layer 20 comparison:
+[info]  Relative L1: 0.0518092
+[info]  Relative L2: 0.0944451
+[info]  Cosine similarity: 0.995632
+[info]  RMSE: 0.171132 | Max error: 90.4562
+Processing vision layer 21
+Error after norm1 layer 21 comparison:
+[info]  Relative L1: 0.0611921
+[info]  Relative L2: 0.111945
+[info]  Cosine similarity: 0.993854
+[info]  RMSE: 0.146987 | Max error: 29.4531
+| NPU time raw: 20796786ns us                              |
+Error after qkv mm layer 21 comparison:
+[info]  Relative L1: 0.0504305
+[info]  Relative L2: 0.0963492
+[info]  Cosine similarity: 0.996024
+[info]  RMSE: 0.116276 | Max error: 9.53152
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 21:
+[info]  Relative L1: 0.0449287
+[info]  Relative L2: 0.0825105
+[info]  Cosine similarity: 0.996621
+[info]  RMSE: 0.113813 | Max error: 9.125
+[info]  Relative L1: 0.0480327
+[info]  Relative L2: 0.0942706
+[info]  Cosine similarity: 0.995626
+[info]  RMSE: 0.114175 | Max error: 6.53125
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 21 comparison:
+[info]  Relative L1: 0.0481444
+[info]  Relative L2: 0.0875594
+[info]  Cosine similarity: 0.996259
+[info]  RMSE: 0.0421583 | Max error: 3.81445
+| NPU time o projection: 10630630ns us                     |
+Error after o projection layer 21 comparison:
+[info]  Relative L1: 0.0367754
+[info]  Relative L2: 0.0671268
+[info]  Cosine similarity: 0.997784
+[info]  RMSE: 0.0369193 | Max error: 6.81147
+Error after residual add layer 21 comparison:
+[info]  Relative L1: 0.0531255
+[info]  Relative L2: 0.096018
+[info]  Cosine similarity: 0.995512
+[info]  RMSE: 0.174097 | Max error: 90.7673
+Error after norm2 layer 21 comparison:
+[info]  Relative L1: 0.0520275
+[info]  Relative L2: 0.10158
+[info]  Cosine similarity: 0.994977
+[info]  RMSE: 1.27334 | Max error: 277.938
+| NPU time mlp fc1: 28285186ns us                          |
+Error after mlp fc1 layer no gelu 21 comparison:
+[info]  Relative L1: 0.0163669
+[info]  Relative L2: 0.0384712
+[info]  Cosine similarity: 0.999503
+[info]  RMSE: 0.829702 | Max error: 51.8213
+Error after mlp fc1 gelu layer 21 comparison:
+[info]  Relative L1: 0.0887494
+[info]  Relative L2: 0.132145
+[info]  Cosine similarity: 0.991227
+[info]  RMSE: 0.0653303 | Max error: 26.4688
+Error after mlp fc2 layer 21 comparison:
+[info]  Relative L1: 0.0489034
+[info]  Relative L2: 0.0886754
+[info]  Cosine similarity: 0.996183
+[info]  RMSE: 0.07467 | Max error: 3.79716
+Error after mlp residual add layer 21 comparison:
+[info]  Relative L1: 0.0557889
+[info]  Relative L2: 0.0970722
+[info]  Cosine similarity: 0.995391
+[info]  RMSE: 0.194722 | Max error: 92.7387
+Processing vision layer 22
+Error after norm1 layer 22 comparison:
+[info]  Relative L1: 0.0664346
+[info]  Relative L2: 0.119851
+[info]  Cosine similarity: 0.993003
+[info]  RMSE: 0.14872 | Max error: 28.6641
+| NPU time raw: 20844535ns us                              |
+Error after qkv mm layer 22 comparison:
+[info]  Relative L1: 0.0554221
+[info]  Relative L2: 0.105718
+[info]  Cosine similarity: 0.995171
+[info]  RMSE: 0.124843 | Max error: 7.85559
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 22:
+[info]  Relative L1: 0.0490782
+[info]  Relative L2: 0.0888774
+[info]  Cosine similarity: 0.996131
+[info]  RMSE: 0.113757 | Max error: 5.89062
+[info]  Relative L1: 0.0521675
+[info]  Relative L2: 0.100403
+[info]  Cosine similarity: 0.995092
+[info]  RMSE: 0.114887 | Max error: 7.08594
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 22 comparison:
+[info]  Relative L1: 0.0515301
+[info]  Relative L2: 0.0954957
+[info]  Cosine similarity: 0.995557
+[info]  RMSE: 0.0536549 | Max error: 3.88281
+| NPU time o projection: 10144916ns us                     |
+Error after o projection layer 22 comparison:
+[info]  Relative L1: 0.0422371
+[info]  Relative L2: 0.0759201
+[info]  Cosine similarity: 0.997121
+[info]  RMSE: 0.0496446 | Max error: 4.16869
+Error after residual add layer 22 comparison:
+[info]  Relative L1: 0.059072
+[info]  Relative L2: 0.098844
+[info]  Cosine similarity: 0.995276
+[info]  RMSE: 0.195444 | Max error: 91.9951
+Error after norm2 layer 22 comparison:
+[info]  Relative L1: 0.0616196
+[info]  Relative L2: 0.114156
+[info]  Cosine similarity: 0.993566
+[info]  RMSE: 1.17371 | Max error: 181.688
+| NPU time mlp fc1: 28075205ns us                          |
+Error after mlp fc1 layer no gelu 22 comparison:
+[info]  Relative L1: 0.0207302
+[info]  Relative L2: 0.0462226
+[info]  Cosine similarity: 0.999223
+[info]  RMSE: 0.799959 | Max error: 44.3703
+Error after mlp fc1 gelu layer 22 comparison:
+[info]  Relative L1: 0.103676
+[info]  Relative L2: 0.150395
+[info]  Cosine similarity: 0.988585
+[info]  RMSE: 0.113432 | Max error: 35.6406
+Error after mlp fc2 layer 22 comparison:
+[info]  Relative L1: 0.0799727
+[info]  Relative L2: 0.141509
+[info]  Cosine similarity: 0.990124
+[info]  RMSE: 0.13611 | Max error: 13.0497
+Error after mlp residual add layer 22 comparison:
+[info]  Relative L1: 0.0670658
+[info]  Relative L2: 0.110272
+[info]  Cosine similarity: 0.994165
+[info]  RMSE: 0.24725 | Max error: 96.5782
+Processing vision layer 23
+Error after norm1 layer 23 comparison:
+[info]  Relative L1: 0.0748149
+[info]  Relative L2: 0.134818
+[info]  Cosine similarity: 0.991221
+[info]  RMSE: 0.154575 | Max error: 32.8594
+| NPU time raw: 20874660ns us                              |
+Error after qkv mm layer 23 comparison:
+[info]  Relative L1: 0.0623895
+[info]  Relative L2: 0.119433
+[info]  Cosine similarity: 0.993733
+[info]  RMSE: 0.150163 | Max error: 9.8169
+Error after apply_rotary_pos_emb_vision_inplace q comparison layer 23:
+[info]  Relative L1: 0.0545707
+[info]  Relative L2: 0.097891
+[info]  Cosine similarity: 0.995277
+[info]  RMSE: 0.129025 | Max error: 6.53906
+[info]  Relative L1: 0.0578471
+[info]  Relative L2: 0.108921
+[info]  Cosine similarity: 0.994205
+[info]  RMSE: 0.123954 | Max error: 6.97656
+end_seq_len updated to 256
+end_seq_len updated to 1024
+end_seq_len updated to 2976
+Error after attention output layer 23 comparison:
+[info]  Relative L1: 0.0608414
+[info]  Relative L2: 0.121235
+[info]  Cosine similarity: 0.992739
+[info]  RMSE: 0.0850432 | Max error: 5.90039
+| NPU time o projection: 9734993ns us                      |
+Error after o projection layer 23 comparison:
+[info]  Relative L1: 0.0598152
+[info]  Relative L2: 0.111456
+[info]  Cosine similarity: 0.993873
+[info]  RMSE: 0.136561 | Max error: 9.48608
+Error after residual add layer 23 comparison:
+[info]  Relative L1: 0.0694551
+[info]  Relative L2: 0.110886
+[info]  Cosine similarity: 0.993949
+[info]  RMSE: 0.291835 | Max error: 97.011
+Error after norm2 layer 23 comparison:
+[info]  Relative L1: 0.0670766
+[info]  Relative L2: 0.123418
+[info]  Cosine similarity: 0.992608
+[info]  RMSE: 0.956111 | Max error: 243.047
+| NPU time mlp fc1: 28060988ns us                          |
+Error after mlp fc1 layer no gelu 23 comparison:
+[info]  Relative L1: 0.0311026
+[info]  Relative L2: 0.0866873
+[info]  Cosine similarity: 0.996997
+[info]  RMSE: 0.989373 | Max error: 373.661
+Error after mlp fc1 gelu layer 23 comparison:
+[info]  Relative L1: 0.0764103
+[info]  Relative L2: 0.117457
+[info]  Cosine similarity: 0.993086
+[info]  RMSE: 0.769575 | Max error: 330.5
+Error after mlp fc2 layer 23 comparison:
+[info]  Relative L1: 0.0646544
+[info]  Relative L2: 0.120923
+[info]  Cosine similarity: 0.992721
+[info]  RMSE: 4.28436 | Max error: 1861.05
+Error after mlp residual add layer 23 comparison:
+[info]  Relative L1: 0.0618297
+[info]  Relative L2: 0.118075
+[info]  Cosine similarity: 0.993063
+[info]  RMSE: 4.28787 | Max error: 1855.41
